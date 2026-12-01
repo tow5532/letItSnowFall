@@ -7,6 +7,7 @@
 ![macOS 13+](https://img.shields.io/badge/macOS-13%2B-black?logo=apple)
 ![Swift](https://img.shields.io/badge/Swift-5.9%2B-F05138?logo=swift&logoColor=white)
 ![SpriteKit](https://img.shields.io/badge/SpriteKit-overlay-5AC8FA)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 <img src="docs/images/hero.png" alt="창 윗면과 Dock 위에 눈이 쌓이고 눈사람들이 서 있는 모습" width="860">
 
@@ -130,3 +131,7 @@ swift test
 - 캐롤은 저작권이 끝난 전통곡(징글벨, 고요한 밤 거룩한 밤, 위 위시 유 어 메리 크리스마스, 덱 더 홀스, 기쁘다 구주 오셨네)의 멜로디를 앱 안에서 합성한 것입니다. 녹음 파일은 들어 있지 않습니다.
 - 배경화면, 눈사람, 제설차는 모두 이 앱의 코드로 그린 그림입니다.
 - 효과음은 macOS 기본 효과음(Glass, Pop, Tink)을 사용합니다.
+
+## 📄 라이선스
+
+[MIT](LICENSE) — 자유롭게 쓰고, 고치고, 배포할 수 있습니다. 저작권 표시와 라이선스 문구만 함께 남겨 주세요.
