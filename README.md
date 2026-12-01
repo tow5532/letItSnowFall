@@ -1,6 +1,8 @@
 <div align="center">
 
-# ❄️ 렛잇스노우맥
+<img src="docs/images/icon.png" alt="렛잇스노우맥 아이콘" width="128">
+
+# 렛잇스노우맥
 
 **바탕화면과 모든 창 위에 눈이 쌓이는 맥 겨울 앱**
 
@@ -108,6 +110,8 @@ Sources/
     ├── HotKeys.swift         # 전역 단축키
     └── Extras.swift          # 배경화면 적용, 캐롤 재생, 로그인 자동 실행
 ```
+
+앱 아이콘은 `scripts/make-icon.swift`로 그린 뒤 `Resources/AppIcon.icns`로 변환해 둔 것입니다.
 
 **동작 원리**: 화면마다 투명한 오버레이 패널을 띄우고 SpriteKit으로 눈을 그립니다. 0.1초마다 `CGWindowListCopyWindowInfo`로 창 위치를 읽어 창 윗면을 눈이 쌓이는 표면으로 만듭니다. 커서가 눈덩이나 눈사람 위에 있을 때만 클릭을 받고, 나머지는 아래 앱으로 통과시킵니다. 포커스를 뺏지 않는 비활성 패널이라 작업 흐름을 방해하지 않습니다.
 
