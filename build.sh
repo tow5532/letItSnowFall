@@ -1,11 +1,12 @@
 #!/bin/bash
-# 릴리스 빌드 후 build/렛잇스노우맥.app 번들을 만든다.
+# 릴리스 빌드 후 build.noindex/렛잇스노우맥.app 번들을 만든다.
 set -euo pipefail
+# 폴더 이름이 .noindex로 끝나면 Spotlight가 색인하지 않아, 설치한 앱과 검색 결과에 두 번 나오지 않는다
 cd "$(dirname "$0")"
 
 swift build -c release
 
-APP="build/렛잇스노우맥.app"
+APP="build.noindex/렛잇스노우맥.app"
 rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 cp .build/release/LetItSnowMac "$APP/Contents/MacOS/"

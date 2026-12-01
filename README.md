@@ -78,10 +78,10 @@
 git clone https://github.com/tow5532/letItSnowFall.git
 cd letItSnowFall
 ./build.sh
-open "build/렛잇스노우맥.app"
+open "build.noindex/렛잇스노우맥.app"
 ```
 
-`build.sh`는 릴리스 빌드 후 `build/렛잇스노우맥.app` 번들을 만들고 임시 서명(ad-hoc)까지 합니다. 계속 쓰려면 앱을 `/Applications`로 옮긴 뒤 메뉴에서 **로그인할 때 자동 실행**을 켜세요.
+`build.sh`는 릴리스 빌드 후 `build.noindex/렛잇스노우맥.app` 번들을 만들고 임시 서명(ad-hoc)까지 합니다. 계속 쓰려면 앱을 `/Applications`로 옮긴 뒤 메뉴에서 **로그인할 때 자동 실행**을 켜세요.
 
 ### 권한
 
